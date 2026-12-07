@@ -1,0 +1,27 @@
+# --- Backups (git history replaces these) ---
+*.bak
+*.old
+*.orig
+*~
+*.pre-*
+
+# --- Editor / tooling junk ---
+*.swp
+*.swo
+.luarc.json/
+.luarc.json
+
+# --- Logs and caches ---
+*.log
+**/cache/
+__pycache__/
+
+# --- Other people's repos cloned inside configs ---
+rofi-themes-collection/
+
+# --- Safety net: never commit secrets or history ---
+.env
+*.key
+*.pem
+*_history
+**/secrets*
