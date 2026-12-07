@@ -9,4 +9,4 @@ configuration {
     me-accept-entry: "MousePrimary";
 }
 
-@theme "/usr/share/rofi/themes/minimal-dark.rasi"
+@theme "minimal-dark"
