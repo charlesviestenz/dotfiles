@@ -1,0 +1,6 @@
+intel-ucode
+linux-headers
+nvidia-open-dkms
+nvidia-settings
+asusctl
+supergfxctl
