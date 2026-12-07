@@ -40,7 +40,6 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("systemctl --user start hyprpolkitagent")
 	hl.exec_cmd("hyprctl setcursor Bibita-Modern-Ice 30")
 	hl.exec_cmd("hyprpaper")
-	hl.exec_cmd("/home/danya/.config/hypr/set-wallpaper.sh")
 end)
 
 -------------------------------
