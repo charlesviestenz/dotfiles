@@ -2,8 +2,10 @@
 
 My Arch Linux + Hyprland setup.
 
+![desktop](assets/screenshot.png)
+
 | | |
-|---|---|
+| --- | --- |
 | WM | Hyprland |
 | Bar | Waybar |
 | Terminal | Kitty |
