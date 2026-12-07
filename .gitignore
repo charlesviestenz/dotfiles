@@ -8,8 +8,6 @@
 # --- Editor / tooling junk ---
 *.swp
 *.swo
-.luarc.json/
-.luarc.json
 
 # --- Logs and caches ---
 *.log
