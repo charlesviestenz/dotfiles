@@ -4,7 +4,7 @@ My Arch Linux + Hyprland setup.
 
 ![desktop](assets/screenshot.png)
 
-| | |
+| Component | Program |
 | --- | --- |
 | WM | Hyprland |
 | Bar | Waybar |
@@ -12,6 +12,7 @@ My Arch Linux + Hyprland setup.
 | Editor | Neovim (LazyVim) |
 | Launcher | Rofi |
 | Screenshots | Satty |
+| Wallpaper | Aphex Twin logo |
 
 ## Install
 
